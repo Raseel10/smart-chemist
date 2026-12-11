@@ -1,4 +1,0 @@
-```text
-   streamlit
-   google-genai
-   pypdf
